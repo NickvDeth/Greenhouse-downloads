@@ -3,22 +3,22 @@
   "appId": "greenhouse-vnc",
   "platforms": {
     "windows-x64": {
-      "version": "0.1.27",
-      "downloadUrl": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.27/Setup-Greenhouse-VNC-0.1.27.exe",
-      "sha256": "fb2b4d94ee2ad509624b5b5357f324a2974daf2c3be0bd5b3d6d3fbb8f8a198a",
-      "bytes": 90076774,
+      "version": "0.1.28",
+      "downloadUrl": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.28/Setup-Greenhouse-VNC-0.1.28.exe",
+      "sha256": "ad0bfab15d8bbebfedb7793c1b9d9622a57897617b5a85dc382865c0f9ca4f6d",
+      "bytes": 90077361,
       "files": [
         {
           "path": "Achterbosch.PlcVnc.exe",
-          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.27/update-ed9b8eece139332776ad9c5965271d772cc9ca90079e0858141ca1397a1bbba9.zip",
-          "sha256": "88a0d2a3e62a62cc96756c221bb3ad73541a24e923b2619f79f4cf936530cac5",
-          "size": 52106522,
-          "archiveSha256": "ed9b8eece139332776ad9c5965271d772cc9ca90079e0858141ca1397a1bbba9",
-          "archiveSize": 46659602
+          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.28/update-d9db4df4d30d1e513002ab622fddd6da1cc21c34b95143936d07dab75039ebe1.zip",
+          "sha256": "21bbc81498e2b6c47528d97ba49737d941815a0273d41c8595ffaa994859c2dd",
+          "size": 52106290,
+          "archiveSha256": "d9db4df4d30d1e513002ab622fddd6da1cc21c34b95143936d07dab75039ebe1",
+          "archiveSize": 46659401
         },
         {
           "path": "GreenhouseUpdate.ps1",
-          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.27/update-b3f9853e0c0472038800bcce49079481e98cee3a5a94f4cbec07baef8d556890.zip",
+          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.28/update-b3f9853e0c0472038800bcce49079481e98cee3a5a94f4cbec07baef8d556890.zip",
           "sha256": "289712cd64da3e14a5618d9c5ad2e3725642b778b3c6fd78bc256a7b97ad0d25",
           "size": 41811,
           "archiveSha256": "b3f9853e0c0472038800bcce49079481e98cee3a5a94f4cbec07baef8d556890",
@@ -27,22 +27,22 @@
       ]
     },
     "windows-arm64": {
-      "version": "0.1.27",
-      "downloadUrl": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.27/Setup-Greenhouse-VNC-0.1.27.exe",
-      "sha256": "fb2b4d94ee2ad509624b5b5357f324a2974daf2c3be0bd5b3d6d3fbb8f8a198a",
-      "bytes": 90076774,
+      "version": "0.1.28",
+      "downloadUrl": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.28/Setup-Greenhouse-VNC-0.1.28.exe",
+      "sha256": "ad0bfab15d8bbebfedb7793c1b9d9622a57897617b5a85dc382865c0f9ca4f6d",
+      "bytes": 90077361,
       "files": [
         {
           "path": "Achterbosch.PlcVnc.exe",
-          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.27/update-9bb4028c05de092792d45791b9a36ef8d8fd0daeb93da93b33f00f01762fbd80.zip",
-          "sha256": "92b1b2f4fb4104c9489af9f7d0a2b484cea71953e26b025682f27c0407ca488d",
-          "size": 50850488,
-          "archiveSha256": "9bb4028c05de092792d45791b9a36ef8d8fd0daeb93da93b33f00f01762fbd80",
-          "archiveSize": 44737932
+          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.28/update-ca9c0f3e3d8f2289618afea38b5e20c42371e12266042bed99009b1f2bbd434d.zip",
+          "sha256": "99d741b0c99fb416217bf4d9487bd9e83e1b17bf363a387d72a789bd3e9d1b66",
+          "size": 50850254,
+          "archiveSha256": "ca9c0f3e3d8f2289618afea38b5e20c42371e12266042bed99009b1f2bbd434d",
+          "archiveSize": 44737722
         },
         {
           "path": "GreenhouseUpdate.ps1",
-          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.27/update-b3f9853e0c0472038800bcce49079481e98cee3a5a94f4cbec07baef8d556890.zip",
+          "url": "https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.28/update-b3f9853e0c0472038800bcce49079481e98cee3a5a94f4cbec07baef8d556890.zip",
           "sha256": "289712cd64da3e14a5618d9c5ad2e3725642b778b3c6fd78bc256a7b97ad0d25",
           "size": 41811,
           "archiveSha256": "b3f9853e0c0472038800bcce49079481e98cee3a5a94f4cbec07baef8d556890",
@@ -54,7 +54,7 @@
   "signedManifest": {
     "algorithm": "RS256",
     "keyId": "greenhouse-release-2026-11",
-    "payload": "eyJzY2hlbWFWZXJzaW9uIjoyLCJhcHBJZCI6ImdyZWVuaG91c2Utdm5jIiwicGxhdGZvcm1zIjp7IndpbmRvd3MteDY0Ijp7InZlcnNpb24iOiIwLjEuMjciLCJkb3dubG9hZFVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9OaWNrdkRldGgvR3JlZW5ob3VzZS1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdm5jLXdpbmRvd3MtdjAuMS4yNy9TZXR1cC1HcmVlbmhvdXNlLVZOQy0wLjEuMjcuZXhlIiwic2hhMjU2IjoiZmIyYjRkOTRlZTJhZDUwOTYyNGI1YjUzNTdmMzI0YTI5NzRkYWYyYzNiZTBiZDViM2Q2ZDNmYmI4ZjhhMTk4YSIsImJ5dGVzIjo5MDA3Njc3NCwiZmlsZXMiOlt7InBhdGgiOiJBY2h0ZXJib3NjaC5QbGNWbmMuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL05pY2t2RGV0aC9HcmVlbmhvdXNlLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92bmMtd2luZG93cy12MC4xLjI3L3VwZGF0ZS1lZDliOGVlY2UxMzkzMzI3NzZhZDljNTk2NTI3MWQ3NzJjYzljYTkwMDc5ZTA4NTgxNDFjYTEzOTdhMWJiYmE5LnppcCIsInNoYTI1NiI6Ijg4YTBkMmEzZTYyYTYyY2M5Njc1NmMyMjFiYjNhZDczNTQxYTI0ZTkyM2IyNjE5Zjc5ZjRjZjkzNjUzMGNhYzUiLCJzaXplIjo1MjEwNjUyMiwiYXJjaGl2ZVNoYTI1NiI6ImVkOWI4ZWVjZTEzOTMzMjc3NmFkOWM1OTY1MjcxZDc3MmNjOWNhOTAwNzllMDg1ODE0MWNhMTM5N2ExYmJiYTkiLCJhcmNoaXZlU2l6ZSI6NDY2NTk2MDJ9LHsicGF0aCI6IkdyZWVuaG91c2VVcGRhdGUucHMxIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL05pY2t2RGV0aC9HcmVlbmhvdXNlLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92bmMtd2luZG93cy12MC4xLjI3L3VwZGF0ZS1iM2Y5ODUzZTBjMDQ3MjAzODgwMGJjY2U0OTA3OTQ4MWU5OGNlZTNhNWE5NGY0Y2JlYzA3YmFlZjhkNTU2ODkwLnppcCIsInNoYTI1NiI6IjI4OTcxMmNkNjRkYTNlMTRhNTYxOGQ5YzVhZDJlMzcyNTY0MmI3NzhiM2M2ZmQ3OGJjMjU2YTdiOTdhZDBkMjUiLCJzaXplIjo0MTgxMSwiYXJjaGl2ZVNoYTI1NiI6ImIzZjk4NTNlMGMwNDcyMDM4ODAwYmNjZTQ5MDc5NDgxZTk4Y2VlM2E1YTk0ZjRjYmVjMDdiYWVmOGQ1NTY4OTAiLCJhcmNoaXZlU2l6ZSI6MTMxMjR9XX0sIndpbmRvd3MtYXJtNjQiOnsidmVyc2lvbiI6IjAuMS4yNyIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL05pY2t2RGV0aC9HcmVlbmhvdXNlLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92bmMtd2luZG93cy12MC4xLjI3L1NldHVwLUdyZWVuaG91c2UtVk5DLTAuMS4yNy5leGUiLCJzaGEyNTYiOiJmYjJiNGQ5NGVlMmFkNTA5NjI0YjViNTM1N2YzMjRhMjk3NGRhZjJjM2JlMGJkNWIzZDZkM2ZiYjhmOGExOThhIiwiYnl0ZXMiOjkwMDc2Nzc0LCJmaWxlcyI6W3sicGF0aCI6IkFjaHRlcmJvc2NoLlBsY1ZuYy5leGUiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vTmlja3ZEZXRoL0dyZWVuaG91c2UtZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3ZuYy13aW5kb3dzLXYwLjEuMjcvdXBkYXRlLTliYjQwMjhjMDVkZTA5Mjc5MmQ0NTc5MWI5YTM2ZWY4ZDhmZDBkYWViOTNkYTkzYjMzZjAwZjAxNzYyZmJkODAuemlwIiwic2hhMjU2IjoiOTJiMWIyZjRmYjQxMDRjOTQ4OWFmOWY3ZDBhMmI0ODRjZWE3MTk1M2UyNmIwMjU2ODJmMjdjMDQwN2NhNDg4ZCIsInNpemUiOjUwODUwNDg4LCJhcmNoaXZlU2hhMjU2IjoiOWJiNDAyOGMwNWRlMDkyNzkyZDQ1NzkxYjlhMzZlZjhkOGZkMGRhZWI5M2RhOTNiMzNmMDBmMDE3NjJmYmQ4MCIsImFyY2hpdmVTaXplIjo0NDczNzkzMn0seyJwYXRoIjoiR3JlZW5ob3VzZVVwZGF0ZS5wczEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vTmlja3ZEZXRoL0dyZWVuaG91c2UtZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3ZuYy13aW5kb3dzLXYwLjEuMjcvdXBkYXRlLWIzZjk4NTNlMGMwNDcyMDM4ODAwYmNjZTQ5MDc5NDgxZTk4Y2VlM2E1YTk0ZjRjYmVjMDdiYWVmOGQ1NTY4OTAuemlwIiwic2hhMjU2IjoiMjg5NzEyY2Q2NGRhM2UxNGE1NjE4ZDljNWFkMmUzNzI1NjQyYjc3OGIzYzZmZDc4YmMyNTZhN2I5N2FkMGQyNSIsInNpemUiOjQxODExLCJhcmNoaXZlU2hhMjU2IjoiYjNmOTg1M2UwYzA0NzIwMzg4MDBiY2NlNDkwNzk0ODFlOThjZWUzYTVhOTRmNGNiZWMwN2JhZWY4ZDU1Njg5MCIsImFyY2hpdmVTaXplIjoxMzEyNH1dfX0sInNpZ25pbmciOnsicHVycG9zZSI6ImdyZWVuaG91c2Utd2luZG93cy11cGRhdGUiLCJrZXlJZCI6ImdyZWVuaG91c2UtcmVsZWFzZS0yMDI2LTExIiwiaXNzdWVkVXRjIjoiMjAyNi0xMi0wMVQxMzowMDo0OS44NjcwNjI5WiJ9fQ==",
-    "signature": "FGWecZv1+BOXxa6ZvArDkyCUXR4UQ9f458VKLOyeoRuGTZzJtf/CC70q8VjMZkOTGfKXoQ/qxSxXK5+R12Ar0GIzZfFQyjjEcjoZgjJ4eI6qtQyubwBAq5ME6ue3nOxHPH1Wa9oG64jGMhkarvTDcKQzYtxdfmKUy1vEdc4vfD4wznXy4ymAYMc0A0YWzFMqBsz5Td4hgOjA6a+gbuMBmzBjO4EMUMAldjn4YFFwRH9uTLPK8jO3rt8A4I32pRC3/Epa+YTI9O/vYdlJlbl5xMNYc/W36X5+mxg8MB7peGiA6OoXkDVgRL//kZq6fuWpZW4yeKedJbqmmu1KLwAcQgueQhDye2tsypikbfyOUSVdzwSdIXV7qSefpcu0VDAA/aoYcwQq7C++ZkQyb7I6WZBVhR7Ua4Py88rkXAFWoF5hE4QTLU3guhOFrnsHpaycUenvRVCVrF9srtgOYkD/TLui9R1x7VV1a0vpEEWF1Yqp8hL2c4mF4AN7i+ixHs0PrY7+bTP5iChfG08fETcXI5mSj+nMFXLh8nWUdcOrJO5oq4jldr8t3QauyPUjo8Igwi7/AzX61Mpau6OcameoDnj9xXfOuU+pFe1LYLtQQLIX563p6TBGYFAdedEUaXF6Tn5reeQPBooRmOC6+7wJdmBO1f01jx09oCNmW7J0XYc="
+    "payload": "eyJzY2hlbWFWZXJzaW9uIjoyLCJhcHBJZCI6ImdyZWVuaG91c2Utdm5jIiwicGxhdGZvcm1zIjp7IndpbmRvd3MteDY0Ijp7InZlcnNpb24iOiIwLjEuMjgiLCJkb3dubG9hZFVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9OaWNrdkRldGgvR3JlZW5ob3VzZS1kb3dubG9hZHMvcmVsZWFzZXMvZG93bmxvYWQvdm5jLXdpbmRvd3MtdjAuMS4yOC9TZXR1cC1HcmVlbmhvdXNlLVZOQy0wLjEuMjguZXhlIiwic2hhMjU2IjoiYWQwYmZhYjE1ZDhiYmViZmVkYjc3OTNjMWI5ZDk2MjJhNTc4OTc2MTdiNWE4NWRjMzgyODY1YzBmOWNhNGY2ZCIsImJ5dGVzIjo5MDA3NzM2MSwiZmlsZXMiOlt7InBhdGgiOiJBY2h0ZXJib3NjaC5QbGNWbmMuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL05pY2t2RGV0aC9HcmVlbmhvdXNlLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92bmMtd2luZG93cy12MC4xLjI4L3VwZGF0ZS1kOWRiNGRmNGQzMGQxZTUxMzAwMmFiNjIyZmRkZDZkYTFjYzIxYzM0Yjk1MTQzOTM2ZDA3ZGFiNzUwMzllYmUxLnppcCIsInNoYTI1NiI6IjIxYmJjODE0OThlMmI2YzQ3NTI4ZDk3YmE0OTczN2Q5NDE4MTVhMDI3M2Q0MWM4NTk1ZmZhYTk5NDg1OWMyZGQiLCJzaXplIjo1MjEwNjI5MCwiYXJjaGl2ZVNoYTI1NiI6ImQ5ZGI0ZGY0ZDMwZDFlNTEzMDAyYWI2MjJmZGRkNmRhMWNjMjFjMzRiOTUxNDM5MzZkMDdkYWI3NTAzOWViZTEiLCJhcmNoaXZlU2l6ZSI6NDY2NTk0MDF9LHsicGF0aCI6IkdyZWVuaG91c2VVcGRhdGUucHMxIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL05pY2t2RGV0aC9HcmVlbmhvdXNlLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92bmMtd2luZG93cy12MC4xLjI4L3VwZGF0ZS1iM2Y5ODUzZTBjMDQ3MjAzODgwMGJjY2U0OTA3OTQ4MWU5OGNlZTNhNWE5NGY0Y2JlYzA3YmFlZjhkNTU2ODkwLnppcCIsInNoYTI1NiI6IjI4OTcxMmNkNjRkYTNlMTRhNTYxOGQ5YzVhZDJlMzcyNTY0MmI3NzhiM2M2ZmQ3OGJjMjU2YTdiOTdhZDBkMjUiLCJzaXplIjo0MTgxMSwiYXJjaGl2ZVNoYTI1NiI6ImIzZjk4NTNlMGMwNDcyMDM4ODAwYmNjZTQ5MDc5NDgxZTk4Y2VlM2E1YTk0ZjRjYmVjMDdiYWVmOGQ1NTY4OTAiLCJhcmNoaXZlU2l6ZSI6MTMxMjR9XX0sIndpbmRvd3MtYXJtNjQiOnsidmVyc2lvbiI6IjAuMS4yOCIsImRvd25sb2FkVXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL05pY2t2RGV0aC9HcmVlbmhvdXNlLWRvd25sb2Fkcy9yZWxlYXNlcy9kb3dubG9hZC92bmMtd2luZG93cy12MC4xLjI4L1NldHVwLUdyZWVuaG91c2UtVk5DLTAuMS4yOC5leGUiLCJzaGEyNTYiOiJhZDBiZmFiMTVkOGJiZWJmZWRiNzc5M2MxYjlkOTYyMmE1Nzg5NzYxN2I1YTg1ZGMzODI4NjVjMGY5Y2E0ZjZkIiwiYnl0ZXMiOjkwMDc3MzYxLCJmaWxlcyI6W3sicGF0aCI6IkFjaHRlcmJvc2NoLlBsY1ZuYy5leGUiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vTmlja3ZEZXRoL0dyZWVuaG91c2UtZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3ZuYy13aW5kb3dzLXYwLjEuMjgvdXBkYXRlLWNhOWMwZjNlM2Q4ZjIyODk2MThhZmVhMzhiNWUyMGM0MjM3MWUxMjI2NjA0MmJlZDk5MDA5YjFmMmJiZDQzNGQuemlwIiwic2hhMjU2IjoiOTlkNzQxYjBjOTlmYjQxNjIxN2JmNGQ5NDg3YmQ5ZTgzZTFiMTdiZjM2M2EzODdkNzJhNzg5YmQzZTlkMWI2NiIsInNpemUiOjUwODUwMjU0LCJhcmNoaXZlU2hhMjU2IjoiY2E5YzBmM2UzZDhmMjI4OTYxOGFmZWEzOGI1ZTIwYzQyMzcxZTEyMjY2MDQyYmVkOTkwMDliMWYyYmJkNDM0ZCIsImFyY2hpdmVTaXplIjo0NDczNzcyMn0seyJwYXRoIjoiR3JlZW5ob3VzZVVwZGF0ZS5wczEiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vTmlja3ZEZXRoL0dyZWVuaG91c2UtZG93bmxvYWRzL3JlbGVhc2VzL2Rvd25sb2FkL3ZuYy13aW5kb3dzLXYwLjEuMjgvdXBkYXRlLWIzZjk4NTNlMGMwNDcyMDM4ODAwYmNjZTQ5MDc5NDgxZTk4Y2VlM2E1YTk0ZjRjYmVjMDdiYWVmOGQ1NTY4OTAuemlwIiwic2hhMjU2IjoiMjg5NzEyY2Q2NGRhM2UxNGE1NjE4ZDljNWFkMmUzNzI1NjQyYjc3OGIzYzZmZDc4YmMyNTZhN2I5N2FkMGQyNSIsInNpemUiOjQxODExLCJhcmNoaXZlU2hhMjU2IjoiYjNmOTg1M2UwYzA0NzIwMzg4MDBiY2NlNDkwNzk0ODFlOThjZWUzYTVhOTRmNGNiZWMwN2JhZWY4ZDU1Njg5MCIsImFyY2hpdmVTaXplIjoxMzEyNH1dfX0sInNpZ25pbmciOnsicHVycG9zZSI6ImdyZWVuaG91c2Utd2luZG93cy11cGRhdGUiLCJrZXlJZCI6ImdyZWVuaG91c2UtcmVsZWFzZS0yMDI2LTExIiwiaXNzdWVkVXRjIjoiMjAyNi0xMi0wMVQxMzo0OTozMy4yMTgzOTEzWiJ9fQ==",
+    "signature": "BYnF8YSyRY5DNC1k9/zWg8NfUTPoudATJkzTVaZaEgDXp/cNlqyUlhyrBBjofChQMiB6suBy8BEjFqYi10p/C1TbI/ps6KnKoJizIl2Zv+kHb5C27ybAIYf2LsEyWJGRduVcMczgbncKNGJqlSSYnE8d7QCXmfTnjBrogHdbMgOXlfu/T9TD6ARqKmBzgBynzu/FWhxWhJtuZtiTZmwjuyWQ8xcudmMTwBtZTUnY3uhp5s6lS75qvSQ7mymGQd8hqlNNUuma7ZGvQFpVAuMZoY8ByA3M22BBkuZKZAGiX3f6ILTGkeMWF1Vt0Edyr2JAFqHhnbz3+N6UMPcRRb3/Pb6zm8OvmI6LVZTDDJrdbX0iz3W3uLS5/GwLjs8vWm1u0q+RRQ2DcNTyGqkeMrV8zBjSWK21rkGjRfkvDM1u/TYS9P/Ndp5aD8ND8nqJ5e2tUlmXxqDqjTOo5hBAQBDBCOkfAIpRotTMjE7DxjeULVXPYwWVQdbifgz56VRKBhtbjkiYxsK3WLnN6K9AJ1bn8zYJLDHVSMJQsi6Q6doFsh0yqtimcRdBKGLIj+2HfCSweXNqcn2cpNms/3L3CNAGVIxOBCeIeCKvDiD21h7nQFMUV0rAQODs/OGyXahSDbDDUndx9zK92QKYraviWqdd0bAy3bL2leCX4diac2wXwes="
   }
 }
