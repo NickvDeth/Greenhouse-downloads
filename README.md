@@ -7,12 +7,12 @@ Officiële downloads en updategegevens. De broncode blijft privé.
 | Greenhouse configurator | 2.2.35 | [Windows-installatieprogramma](https://github.com/NickvDeth/Greenhouse-downloads/releases/download/proxy-v2.2.35/Setup-Greenhouse-Configurator-2.2.35.exe) |
 | Greenhouse Backup | 1.1.17 | [Windows x64-installatieprogramma](https://github.com/NickvDeth/Greenhouse-downloads/releases/download/backup-v1.1.17/Setup-Greenhouse-Backup-1.1.17.exe) |
 | Greenhouse PLC Updater | 2.2.17 | [Windows-installatieprogramma](https://github.com/NickvDeth/Greenhouse-downloads/releases/download/plc-updater-v2.2.17/Setup-Greenhouse-PLC-Updater-2.2.17.exe) |
-| Greenhouse VNC | 0.1.26 | [Windows-installatieprogramma voor x64 en ARM64](https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.26/Setup-Greenhouse-VNC-0.1.26.exe) |
+| Greenhouse VNC | 0.1.27 | [Windows-installatieprogramma voor x64 en ARM64](https://github.com/NickvDeth/Greenhouse-downloads/releases/download/vnc-windows-v0.1.27/Setup-Greenhouse-VNC-0.1.27.exe) |
 | Achterbosch IP Tool | 1.4.2 | [Windows x64-installatieprogramma](https://github.com/NickvDeth/Greenhouse-downloads/releases/download/ip-tool-v1.4.2/AchterboschIPTool-win-Setup.exe) |
 
 De installatieprogramma’s van de vier Greenhouse-apps plaatsen elk programma standaard in een eigen map onder `C:\Program Files\Achterbosch`. Tijdens de installatie kun je kiezen of je een snelkoppeling op het bureaublad wilt.
 
-Dubbelklik in de adreslijst van Greenhouse VNC op een PLC. Een staand PLC-scherm opent zo groot als op je monitor past, met behoud van de beeldverhouding. Liggende schermen openen op **100%**. Bij **100%** kun je de pop-up ook rond een smal PLC-scherm laten passen. Als de werkbalk te breed is, gaan de knoppen verder op de volgende regel. Het installatieprogramma kiest automatisch de juiste uitvoering voor Windows x64 of ARM64.
+Dubbelklik in de adreslijst van Greenhouse VNC op een PLC. Elke nieuwe verbinding opent op **100%**, ook bij een staand scherm. De pop-up sluit om het PLC-beeld en blijft binnen het werkgebied van je monitor. Wil je een staand scherm groter weergeven, kies dan **Passend in venster** en daarna **Venster aanpassen aan beeld**. Het installatieprogramma kiest automatisch de juiste uitvoering voor Windows x64 of ARM64.
 
 Kies in **Greenhouse configurator 2.2.35** onder **FTP-server** voor **Download standaard XML**. De standaardbrowser opent SharePoint. Meld je zo nodig aan met een Microsoft-account dat toegang heeft tot het bestand. Open de gedownloade XML in de app via **Andere XML kiezen…**. Je kunt daar ook een eigen FileZilla-export kiezen.
 
